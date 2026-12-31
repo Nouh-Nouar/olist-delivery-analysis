@@ -11,6 +11,7 @@ Late deliveries may be lowering customer satisfaction. Where do delays happen, a
 - The late rate peaked at 19.0% in March 2018.
 
 ![Review score by delivery status](images/score_by_delivery.png)
+![Power BI dashboard](images/dashboard.png)
 
 ## Recommendations
 See [recommendations](docs/recommendations.md).
